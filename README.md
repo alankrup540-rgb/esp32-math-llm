@@ -95,4 +95,4 @@ Keep other heavy programs closed while training, or it can slow down a lot.
 ## Notes
 - The board's Wi-Fi is open (no password) and has no internet, so only phones next to it can reach the page. Do not put your home Wi-Fi details in the code.
 - Not tested: `run.c`, boards other than the one above, Linux/Mac.
-- No license has been chosen yet. Ask before reusing the code.
+- Licensed under the MIT License (see `LICENSE`): free to use, change and share.
